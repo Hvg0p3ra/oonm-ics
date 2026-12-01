@@ -1,0 +1,55 @@
+name: Mise à jour quotidienne de l'agenda
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # tous les jours à 05:00 UTC (6h ou 7h à Paris)
+  workflow_dispatch:       # bouton "Run workflow" pour lancer à la main
+
+permissions:
+  contents: write   # pour commiter data/events.json
+  pages: write      # pour publier sur GitHub Pages
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Scraper et générer l'ICS
+        run: python scrape.py --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+
+      # Garde l'historique : chaque changement de date/lieu/tarif apparaît dans git log -p data/events.json
+      - name: Commiter les données si elles ont changé
+        run: |
+          git config user.name "agenda-bot"
+          git config user.email "agenda-bot@users.noreply.github.com"
+          git add data/events.json
+          git diff --cached --quiet || git commit -m "Mise à jour du programme $(date -u +%F)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
