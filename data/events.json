@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:23:35.169368+00:00",
+  "generated_at": "2026-12-02T07:02:45.807447+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -31,8 +31,8 @@
       "id": "41397",
       "title": "Petit Parcours : Bulbe",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/petit-parcours-bulbe/",
-      "ticket_url": null,
-      "status": "sold_out",
+      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/512-Petits-Parcours",
+      "status": "on_sale",
       "lieu": "Opéra Comédie | Salle Bagouet",
       "duration_text": "±40mn",
       "duration_min": null,
@@ -49,7 +49,7 @@
         {
           "date": "2026-12-05",
           "time": "11:00",
-          "note": "| complet"
+          "note": "| Bientôt complet"
         },
         {
           "date": "2026-12-06",
