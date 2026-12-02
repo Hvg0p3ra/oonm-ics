@@ -2,7 +2,7 @@ name: Mise à jour quotidienne de l'agenda
 
 on:
   schedule:
-    - cron: "0 5 * * *"   # tous les jours à 05:00 UTC (6h ou 7h à Paris)
+    - cron: "0 9,16 * * *"   # tous les jours à 09:00 UTC et 16:00 UTC
   workflow_dispatch:       # bouton "Run workflow" pour lancer à la main
 
 permissions:
