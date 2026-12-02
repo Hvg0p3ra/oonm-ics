@@ -1,7 +1,1103 @@
 {
-  "generated_at": "2026-12-02T07:02:45.807447+00:00",
+  "generated_at": "2026-12-02T08:53:05.866669+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
+    {
+      "id": "sous-les-etoiles",
+      "title": "Sous les étoiles",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/sous-les-etoiles/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Théâtre de l’Agora | Cité Internationale de la Danse",
+      "duration_text": "±1h sans entracte",
+      "duration_min": 60,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-09-05",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "quatuor-cordes-et-flute-saint-genis-des-fontaines-septembre-2026",
+      "title": "Quatuor cordes et flûte",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/quatuor-cordes-et-flute-saint-genis-des-fontaines-septembre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Saint-Génis-des-Fontaines | Église St Michel",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-09-06",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "oum-festival-arabesques-2026",
+      "title": "Oum",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/oum-festival-arabesques-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-09-08",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "bachar-mar-khalife-christophe-festival-arabesques-2026",
+      "title": "Bachar Mar-Khalifé joue Christophe",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/bachar-mar-khalife-christophe-festival-arabesques-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1h20",
+      "duration_min": 80,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-09-09",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "concert-de-rentree-2026",
+      "title": "Concert de rentrée",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-de-rentree-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1h20 avec entracte",
+      "duration_min": 80,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-09-11",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-09-12",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "2 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "concert-du-patrimoine-2027",
+      "title": "Concert du Patrimoine",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-du-patrimoine-2027/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1h30 avec entracte",
+      "duration_min": 90,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-09-18",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-09-19",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "2 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "inoubliable",
+      "title": "Inoubliable",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/inoubliable/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Salle Molière | Opéra Comédie",
+      "duration_text": "±1h10",
+      "duration_min": 70,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-09-19",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "journees-europeennes-du-patrimoine-26-27",
+      "title": "Journées Européennes du Patrimoine",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/journees-europeennes-du-patrimoine-26-27/",
+      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/592-Visites-guidees-de-l-Opera-Comedie",
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-09-19",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-09-20",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "2 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "harmonie-yoga-sep-2026",
+      "title": "Harmonie : Yoga",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/harmonie-yoga-sep-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie | Grand Foyer",
+      "duration_text": "±1h",
+      "duration_min": 60,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-09-20",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "medee-charpentier",
+      "title": "Médée",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/medee-charpentier/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "± 3 h15 avec entracte",
+      "duration_min": 195,
+      "tarifs_text": "48€ | 37€ | 33€ | 28€",
+      "prices": [
+        48.0,
+        37.0,
+        33.0,
+        28.0
+      ],
+      "occurrences": [
+        {
+          "date": "2026-09-22",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "carmina-burana-2026",
+      "title": "Carmina Burana",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/carmina-burana-2026/",
+      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/384-Garderie-artistique",
+      "status": null,
+      "lieu": "Opéra Berlioz | Le Corum",
+      "duration_text": "± 1 h 10 sans entracte",
+      "duration_min": 70,
+      "tarifs_text": "66€ | 56€ | 50€ | 40€ | 25€",
+      "prices": [
+        66.0,
+        56.0,
+        50.0,
+        40.0,
+        25.0
+      ],
+      "occurrences": [
+        {
+          "date": "2026-10-02",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-03",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-04",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "3 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "concert-d-ouverture",
+      "title": "Concert d’ouverture",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-d-ouverture/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Montpellier | Zénith Sud",
+      "duration_text": "±1h50 avec entracte",
+      "duration_min": 110,
+      "tarifs_text": "Suite au changement de lieu lié à la fermeture temporaire du Corum,",
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-10-09",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "au-coeur-de-lorchestre-2026",
+      "title": "Au cœur de l’orchestre",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/au-coeur-de-lorchestre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Montpellier | Zénith Sud",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-10-10",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "quatuor-de-bassons-argeles-sur-mer-octobre-2026",
+      "title": "Quatuor de bassons",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/quatuor-de-bassons-argeles-sur-mer-octobre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Argelès-sur-Mer | Salle Buisson",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-10-11",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "a-shamanic-funky-night",
+      "title": "A Shamanic funky night",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/a-shamanic-funky-night/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-10-13",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "piano-violon-violoncelle-octobre-2026",
+      "title": "Trio piano violon violoncelle",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/piano-violon-violoncelle-octobre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Bédarieux | La Tuilerie",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-10-14",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "terres-de-feu",
+      "title": "Terres de feu",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/terres-de-feu/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1h40 avec entracte",
+      "duration_min": 100,
+      "tarifs_text": "48€ | 37€ | 33€ | 28€",
+      "prices": [
+        48.0,
+        37.0,
+        33.0,
+        28.0
+      ],
+      "occurrences": [
+        {
+          "date": "2026-10-16",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-17",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "2 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "jeu-de-piste-au-voleur",
+      "title": "Jeu de piste",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/jeu-de-piste-au-voleur/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1h",
+      "duration_min": 60,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-10-17",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-19",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-20",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-21",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-23",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-24",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-25",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-27",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-28",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-29",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "10 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "mozart-lenchanteur-beziers-octobre-2026",
+      "title": "Mozart l’Enchanteur",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/mozart-lenchanteur-beziers-octobre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Béziers | Domaine de Bayssan",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-10-18",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "orchestre-national-montpellier-occitanie-perpignan-octobre-2026",
+      "title": "Orchestre national Montpellier Occitanie",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/orchestre-national-montpellier-occitanie-perpignan-octobre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Perpignan | L'Archipel, Scène Nationale",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-10-18",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "passion-opera",
+      "title": "Passion opéra",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/passion-opera/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1 h 20 sans entracte",
+      "duration_min": 80,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-10-24",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-10-25",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "2 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "concert-halloween-2026",
+      "title": "Concert Halloween",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-halloween-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1h20 sans entracte",
+      "duration_min": 80,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-10-30",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "opera-junior-busan-metropolitan-junior-chorus",
+      "title": "Opéra Junior & Busan Metropolitan Junior Chorus",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/opera-junior-busan-metropolitan-junior-chorus/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1h20 avec entracte",
+      "duration_min": 80,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-01",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "intimacy",
+      "title": "Intimacy",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/intimacy/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1h",
+      "duration_min": 60,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-02",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "midi-musical-busan-metropolitan-junior-chorus",
+      "title": "Midi musical",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/midi-musical-busan-metropolitan-junior-chorus/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Salle Molière | Opéra Comédie",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-04",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "grandes-voix-dafrique",
+      "title": "Grandes Voix d’Afrique",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/grandes-voix-dafrique/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "± 1h30 sans entracte",
+      "duration_min": 90,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-06",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "sextuor-saint-hippolyte-du-fort-novembre-2026",
+      "title": "Sextuor",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/sextuor-saint-hippolyte-du-fort-novembre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Saint-Hippolyte-du-Fort | Espace Culturel",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-07",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "autour-des-suites",
+      "title": "Autour des Suites",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/autour-des-suites/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1h20 sans entracte",
+      "duration_min": 80,
+      "tarifs_text": "20€",
+      "prices": [
+        20.0
+      ],
+      "occurrences": [
+        {
+          "date": "2026-11-08",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "a-la-cour-de-coree",
+      "title": "À la cour de Corée",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/a-la-cour-de-coree/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Salle Molière | Opéra Comédie",
+      "duration_text": "±1h sans entracte",
+      "duration_min": 60,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-10",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "ateliers-danse",
+      "title": "Ateliers de danse",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/ateliers-danse/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie | Grand Foyer",
+      "duration_text": "±1h30",
+      "duration_min": 90,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-11",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-11-14",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "2 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "brahms",
+      "title": "Brahms",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/brahms/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Montpellier | Zénith Sud",
+      "duration_text": "±2h avec entracte",
+      "duration_min": 120,
+      "tarifs_text": "Suite au déplacement au Zénith, ce concert est proposé aux tarifs suivant :",
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-13",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "bleu-le-ciel-comme-limite",
+      "title": "Bleu, le ciel comme limite",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/bleu-le-ciel-comme-limite/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie | Grand Foyer",
+      "duration_text": "±45min.",
+      "duration_min": 45,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-14",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-11-15",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "2 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "quatuor-cor-des-palavas-les-flots-novembre-2026",
+      "title": "Quatuor COR-des",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/quatuor-cor-des-palavas-les-flots-novembre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Palavas-les-Flots | Église Saint-Pierre",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-15",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "quatuor-quatrames-la-fage-saint-julien-novembre-2026",
+      "title": "Quatuor Quatrâmes",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/quatuor-quatrames-la-fage-saint-julien-novembre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "La Fage-Saint-Julien | Espace communal",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-15",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "dvorak-tchaikovski-crr",
+      "title": "Dvorak • Tchaïkovski",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/dvorak-tchaikovski-crr/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Montpellier | Cité des Arts - CRR",
+      "duration_text": "±",
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-19",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "lopera-aux-etudiants-2026",
+      "title": "L’Opéra aux étudiants",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/lopera-aux-etudiants-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": "gratuit sur inscription",
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-19",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "l-opera-des-fleurs",
+      "title": "L’Opéra des fleurs Hwajeonga",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/l-opera-des-fleurs/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "± 2 h30 avec entracte",
+      "duration_min": 150,
+      "tarifs_text": "31€ | 29€ | 22€ | 16€",
+      "prices": [
+        31.0,
+        29.0,
+        22.0,
+        16.0
+      ],
+      "occurrences": [
+        {
+          "date": "2026-11-20",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-11-21",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-11-22",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "3 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "traversee",
+      "title": "Traversée",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/traversee/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Salle Molière | Opéra Comédie",
+      "duration_text": "±1h10 sans entracte",
+      "duration_min": 70,
+      "tarifs_text": "20€",
+      "prices": [
+        20.0
+      ],
+      "occurrences": [
+        {
+          "date": "2026-11-21",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "exils-3",
+      "title": "Exils #3",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/exils-3/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Vendargues | V Studios 2 (Lieu-Dit Lou Bigos, 660 RN 113)",
+      "duration_text": "±2h20 avec entracte",
+      "duration_min": 140,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-27",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "los-elementos",
+      "title": "Los Elementos",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/los-elementos/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±1h10 sans entracte",
+      "duration_min": 70,
+      "tarifs_text": "20€",
+      "prices": [
+        20.0
+      ],
+      "occurrences": [
+        {
+          "date": "2026-11-29",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "sextuor-gignac-novembre-2026",
+      "title": "Sextuor",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/sextuor-gignac-novembre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Gignac | Le Sonambule",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2026-11-29",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
+    {
+      "id": "concert-solidaire-pour-habitat-et-humanisme-novembre-2026",
+      "title": "Concert solidaire pour Habitat et Humanisme",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-solidaire-pour-habitat-et-humanisme-novembre-2026/",
+      "ticket_url": null,
+      "status": null,
+      "lieu": "Opéra Comédie",
+      "duration_text": "±2h",
+      "duration_min": 120,
+      "tarifs_text": "de 10€ à 50€",
+      "prices": [
+        50.0,
+        10.0
+      ],
+      "occurrences": [
+        {
+          "date": "2026-11-30",
+          "time": null,
+          "note": null
+        }
+      ],
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
+    },
     {
       "id": "40188",
       "title": "Concert de l’Avent",
@@ -2236,750 +3332,6 @@
         }
       ],
       "warnings": []
-    },
-    {
-      "id": "a-shamanic-funky-night",
-      "title": "A Shamanic funky night",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/a-shamanic-funky-night/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "ateliers-danse",
-      "title": "Ateliers de danse",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/ateliers-danse/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie | Grand Foyer",
-      "duration_text": "±1h30",
-      "duration_min": 90,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "au-coeur-de-lorchestre-2026",
-      "title": "Au cœur de l’orchestre",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/au-coeur-de-lorchestre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Montpellier | Zénith Sud",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "autour-des-suites",
-      "title": "Autour des Suites",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/autour-des-suites/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1h20 sans entracte",
-      "duration_min": 80,
-      "tarifs_text": "20€",
-      "prices": [
-        20.0
-      ],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "bachar-mar-khalife-christophe-festival-arabesques-2026",
-      "title": "Bachar Mar-Khalifé joue Christophe",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/bachar-mar-khalife-christophe-festival-arabesques-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1h20",
-      "duration_min": 80,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "bleu-le-ciel-comme-limite",
-      "title": "Bleu, le ciel comme limite",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/bleu-le-ciel-comme-limite/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie | Grand Foyer",
-      "duration_text": "±45min.",
-      "duration_min": 45,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "brahms",
-      "title": "Brahms",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/brahms/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Montpellier | Zénith Sud",
-      "duration_text": "±2h avec entracte",
-      "duration_min": 120,
-      "tarifs_text": "Suite au déplacement au Zénith, ce concert est proposé aux tarifs suivant :",
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "carmina-burana-2026",
-      "title": "Carmina Burana",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/carmina-burana-2026/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/384-Garderie-artistique",
-      "status": null,
-      "lieu": "Opéra Berlioz | Le Corum",
-      "duration_text": "± 1 h 10 sans entracte",
-      "duration_min": 70,
-      "tarifs_text": "66€ | 56€ | 50€ | 40€ | 25€",
-      "prices": [
-        66.0,
-        56.0,
-        50.0,
-        40.0,
-        25.0
-      ],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "concert-halloween-2026",
-      "title": "Concert Halloween",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-halloween-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1h20 sans entracte",
-      "duration_min": 80,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "concert-de-rentree-2026",
-      "title": "Concert de rentrée",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-de-rentree-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1h20 avec entracte",
-      "duration_min": 80,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "concert-du-patrimoine-2027",
-      "title": "Concert du Patrimoine",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-du-patrimoine-2027/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1h30 avec entracte",
-      "duration_min": 90,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "concert-d-ouverture",
-      "title": "Concert d’ouverture",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-d-ouverture/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Montpellier | Zénith Sud",
-      "duration_text": "±1h50 avec entracte",
-      "duration_min": 110,
-      "tarifs_text": "Suite au changement de lieu lié à la fermeture temporaire du Corum,",
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "concert-solidaire-pour-habitat-et-humanisme-novembre-2026",
-      "title": "Concert solidaire pour Habitat et Humanisme",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-solidaire-pour-habitat-et-humanisme-novembre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±2h",
-      "duration_min": 120,
-      "tarifs_text": "de 10€ à 50€",
-      "prices": [
-        50.0,
-        10.0
-      ],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "dvorak-tchaikovski-crr",
-      "title": "Dvorak • Tchaïkovski",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/dvorak-tchaikovski-crr/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Montpellier | Cité des Arts - CRR",
-      "duration_text": "±",
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "exils-3",
-      "title": "Exils #3",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/exils-3/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Vendargues | V Studios 2 (Lieu-Dit Lou Bigos, 660 RN 113)",
-      "duration_text": "±2h20 avec entracte",
-      "duration_min": 140,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "grandes-voix-dafrique",
-      "title": "Grandes Voix d’Afrique",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/grandes-voix-dafrique/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "± 1h30 sans entracte",
-      "duration_min": 90,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "harmonie-yoga-sep-2026",
-      "title": "Harmonie : Yoga",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/harmonie-yoga-sep-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie | Grand Foyer",
-      "duration_text": "±1h",
-      "duration_min": 60,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "inoubliable",
-      "title": "Inoubliable",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/inoubliable/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Salle Molière | Opéra Comédie",
-      "duration_text": "±1h10",
-      "duration_min": 70,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "intimacy",
-      "title": "Intimacy",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/intimacy/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1h",
-      "duration_min": 60,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "jeu-de-piste-au-voleur",
-      "title": "Jeu de piste",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/jeu-de-piste-au-voleur/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1h",
-      "duration_min": 60,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "journees-europeennes-du-patrimoine-26-27",
-      "title": "Journées Européennes du Patrimoine",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/journees-europeennes-du-patrimoine-26-27/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/592-Visites-guidees-de-l-Opera-Comedie",
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "los-elementos",
-      "title": "Los Elementos",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/los-elementos/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1h10 sans entracte",
-      "duration_min": 70,
-      "tarifs_text": "20€",
-      "prices": [
-        20.0
-      ],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "lopera-aux-etudiants-2026",
-      "title": "L’Opéra aux étudiants",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/lopera-aux-etudiants-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": "gratuit sur inscription",
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "l-opera-des-fleurs",
-      "title": "L’Opéra des fleurs Hwajeonga",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/l-opera-des-fleurs/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "± 2 h30 avec entracte",
-      "duration_min": 150,
-      "tarifs_text": "31€ | 29€ | 22€ | 16€",
-      "prices": [
-        31.0,
-        29.0,
-        22.0,
-        16.0
-      ],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "midi-musical-busan-metropolitan-junior-chorus",
-      "title": "Midi musical",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/midi-musical-busan-metropolitan-junior-chorus/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Salle Molière | Opéra Comédie",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "mozart-lenchanteur-beziers-octobre-2026",
-      "title": "Mozart l’Enchanteur",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/mozart-lenchanteur-beziers-octobre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Béziers | Domaine de Bayssan",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "medee-charpentier",
-      "title": "Médée",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/medee-charpentier/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "± 3 h15 avec entracte",
-      "duration_min": 195,
-      "tarifs_text": "48€ | 37€ | 33€ | 28€",
-      "prices": [
-        48.0,
-        37.0,
-        33.0,
-        28.0
-      ],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "opera-junior-busan-metropolitan-junior-chorus",
-      "title": "Opéra Junior & Busan Metropolitan Junior Chorus",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/opera-junior-busan-metropolitan-junior-chorus/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1h20 avec entracte",
-      "duration_min": 80,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "orchestre-national-montpellier-occitanie-perpignan-octobre-2026",
-      "title": "Orchestre national Montpellier Occitanie",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/orchestre-national-montpellier-occitanie-perpignan-octobre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Perpignan | L'Archipel, Scène Nationale",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "oum-festival-arabesques-2026",
-      "title": "Oum",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/oum-festival-arabesques-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "passion-opera",
-      "title": "Passion opéra",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/passion-opera/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1 h 20 sans entracte",
-      "duration_min": 80,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "quatuor-cor-des-palavas-les-flots-novembre-2026",
-      "title": "Quatuor COR-des",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/quatuor-cor-des-palavas-les-flots-novembre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Palavas-les-Flots | Église Saint-Pierre",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "quatuor-quatrames-la-fage-saint-julien-novembre-2026",
-      "title": "Quatuor Quatrâmes",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/quatuor-quatrames-la-fage-saint-julien-novembre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "La Fage-Saint-Julien | Espace communal",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "quatuor-cordes-et-flute-saint-genis-des-fontaines-septembre-2026",
-      "title": "Quatuor cordes et flûte",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/quatuor-cordes-et-flute-saint-genis-des-fontaines-septembre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Saint-Génis-des-Fontaines | Église St Michel",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "quatuor-de-bassons-argeles-sur-mer-octobre-2026",
-      "title": "Quatuor de bassons",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/quatuor-de-bassons-argeles-sur-mer-octobre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Argelès-sur-Mer | Salle Buisson",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "sextuor-saint-hippolyte-du-fort-novembre-2026",
-      "title": "Sextuor",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/sextuor-saint-hippolyte-du-fort-novembre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Saint-Hippolyte-du-Fort | Espace Culturel",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "sextuor-gignac-novembre-2026",
-      "title": "Sextuor",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/sextuor-gignac-novembre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Gignac | Le Sonambule",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "sous-les-etoiles",
-      "title": "Sous les étoiles",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/sous-les-etoiles/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Théâtre de l’Agora | Cité Internationale de la Danse",
-      "duration_text": "±1h sans entracte",
-      "duration_min": 60,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "terres-de-feu",
-      "title": "Terres de feu",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/terres-de-feu/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Opéra Comédie",
-      "duration_text": "±1h40 avec entracte",
-      "duration_min": 100,
-      "tarifs_text": "48€ | 37€ | 33€ | 28€",
-      "prices": [
-        48.0,
-        37.0,
-        33.0,
-        28.0
-      ],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "traversee",
-      "title": "Traversée",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/traversee/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Salle Molière | Opéra Comédie",
-      "duration_text": "±1h10 sans entracte",
-      "duration_min": 70,
-      "tarifs_text": "20€",
-      "prices": [
-        20.0
-      ],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "piano-violon-violoncelle-octobre-2026",
-      "title": "Trio piano violon violoncelle",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/piano-violon-violoncelle-octobre-2026/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Bédarieux | La Tuilerie",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
-    },
-    {
-      "id": "a-la-cour-de-coree",
-      "title": "À la cour de Corée",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/a-la-cour-de-coree/",
-      "ticket_url": null,
-      "status": null,
-      "lieu": "Salle Molière | Opéra Comédie",
-      "duration_text": "±1h sans entracte",
-      "duration_min": 60,
-      "tarifs_text": null,
-      "prices": [],
-      "occurrences": [],
-      "warnings": [
-        "bloc 'Prochaines dates' introuvable : horaires inconnus",
-        "aucune date trouvée"
-      ]
     }
   ]
 }
