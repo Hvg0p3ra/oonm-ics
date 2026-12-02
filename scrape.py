@@ -83,19 +83,48 @@ def fetch(session, url, retries=3):
 
 
 # --------------------------------------------------------------------------- parsing
+CARD_MONTHS = {
+    "janv": 1, "févr": 2, "fevr": 2, "mars": 3, "avr": 4, "mai": 5, "juin": 6,
+    "juil": 7, "août": 8, "aout": 8, "sept": 9, "oct": 10, "nov": 11, "déc": 12, "dec": 12,
+}
+_MON = "|".join(CARD_MONTHS)
+CARD_TAIL_RE = re.compile(rf"((?:\d{{1,2}}\s*(?:{_MON})\.?\s*\|?\s*)+)$", re.I)
+CARD_DATE_RE = re.compile(rf"(\d{{1,2}})\s*({_MON})", re.I)
+
+
+def parse_card_dates(text):
+    """Dates affichées sur la carte de la page programme, ex. '22 déc. | 23 déc.'.
+    Contrairement aux pages spectacle, elles incluent aussi les dates passées."""
+    before = re.split(r"découvrir", text, flags=re.I)[0].strip()
+    m = CARD_TAIL_RE.search(before)
+    if not m:
+        return []
+    dates = []
+    for day, mon in CARD_DATE_RE.findall(m.group(1)):
+        month = CARD_MONTHS[mon.lower()]
+        try:
+            iso = date(infer_year(month), month, int(day)).isoformat()
+        except ValueError:
+            continue
+        if iso not in dates:
+            dates.append(iso)
+    return dates
+
+
 def parse_listing(page_html):
-    """Retourne {url_spectacle: statut} d'après les cartes de la page programme."""
+    """Retourne {url_spectacle: (statut, dates_de_la_carte)} d'après la page programme."""
     soup = BeautifulSoup(page_html, "html.parser")
     found = {}
     for a in soup.select('a[href*="/evenements/"]'):
         url = urljoin(BASE, a["href"]).split("#")[0].split("?")[0]
         if not re.search(r"/evenements/[^/]+/?$", url):
             continue
-        text = a.get_text(" ", strip=True).lower()
-        status = next((code for code, word in STATUS_PATTERNS if word in text), None)
-        # Si le même lien apparaît plusieurs fois, on garde le statut le plus informatif.
-        if url not in found or (found[url] is None and status):
-            found[url] = status
+        raw = a.get_text(" ", strip=True)
+        status = next((code for code, word in STATUS_PATTERNS if word in raw.lower()), None)
+        dates = parse_card_dates(raw)
+        # Si le même lien apparaît plusieurs fois, on garde le plus d'informations.
+        old_status, old_dates = found.get(url, (None, []))
+        found[url] = (old_status or status, old_dates + [d for d in dates if d not in old_dates])
     return found
 
 
@@ -172,7 +201,7 @@ def parse_duration(txt):
     return int(m.group(1)) if m else None
 
 
-def parse_event(url, status, page_html):
+def parse_event(url, status, page_html, card_dates=None):
     soup = BeautifulSoup(page_html, "html.parser")
     warnings = []
 
@@ -216,6 +245,15 @@ def parse_event(url, status, page_html):
             warnings.append(f"pas d'horaire pour le {d.isoformat()}")
         for t in times:
             occurrences.append({"date": d.isoformat(), "time": t, "note": " ".join(s["notes"]) or None})
+
+    # Dates passées : absentes de la page spectacle mais présentes sur la carte du programme.
+    have = {o["date"] for o in occurrences}
+    from_card = [d for d in (card_dates or []) if d not in have]
+    for d in from_card:
+        occurrences.append({"date": d, "time": None, "note": None})
+    if from_card:
+        warnings = [w for w in warnings if not w.startswith("pas d'horaire")]
+        warnings.append(f"{len(from_card)} date(s) issue(s) de la page programme, sans horaire")
 
     lieu = grab(r"Lieu", text)
     duree = grab(r"Durée", text)
@@ -397,9 +435,9 @@ def main():
     items = list(listing.items())[: args.limit or None]
 
     events, failures = [], 0
-    for i, (url, status) in enumerate(items, 1):
+    for i, (url, (status, card_dates)) in enumerate(items, 1):
         try:
-            events.append(parse_event(url, status, fetch(session, url)))
+            events.append(parse_event(url, status, fetch(session, url), card_dates))
         except Exception as exc:  # une page en échec ne doit pas bloquer les autres
             failures += 1
             print(f"  ! {url} : {exc}", file=sys.stderr)
