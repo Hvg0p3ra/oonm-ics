@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:44:29.753595+00:00",
+  "generated_at": "2026-12-03T11:14:41.875793+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1118,7 +1118,7 @@
         {
           "date": "2026-12-05",
           "time": "19:00",
-          "note": null
+          "note": "Télécharger la feuille de salle"
         }
       ],
       "warnings": []
@@ -1127,8 +1127,8 @@
       "id": "41397",
       "title": "Petit Parcours : Bulbe",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/petit-parcours-bulbe/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/512-Petits-Parcours",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": "sold_out",
       "lieu": "Opéra Comédie | Salle Bagouet",
       "duration_text": "±40mn",
       "duration_min": null,
@@ -1145,7 +1145,7 @@
         {
           "date": "2026-12-05",
           "time": "11:00",
-          "note": "| Bientôt complet"
+          "note": "| complet"
         },
         {
           "date": "2026-12-06",
@@ -1164,8 +1164,8 @@
       "id": "40231",
       "title": "Quatuor Arod",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/quatuor-arod-2026/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/453-Quatuor-Arod",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": "sold_out",
       "lieu": "Salle Molière | Opéra Comédie",
       "duration_text": "±1h30 avec entracte",
       "duration_min": 90,
@@ -1177,7 +1177,7 @@
         {
           "date": "2026-12-05",
           "time": "19:00",
-          "note": "| Bientôt complet"
+          "note": "| complet"
         }
       ],
       "warnings": []
