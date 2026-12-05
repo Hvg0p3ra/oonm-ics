@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:51:04.806667+00:00",
+  "generated_at": "2026-12-05T09:44:38.025582+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1113,12 +1113,12 @@
         {
           "date": "2026-12-04",
           "time": "20:00",
-          "note": null
+          "note": "Télécharger la feuille de salle"
         },
         {
           "date": "2026-12-05",
           "time": "19:00",
-          "note": "Télécharger la feuille de salle"
+          "note": "Dates passées"
         }
       ],
       "warnings": []
@@ -1140,7 +1140,7 @@
         {
           "date": "2026-12-05",
           "time": "09:30",
-          "note": "| complet"
+          "note": "Conte musical de marionnettes"
         },
         {
           "date": "2026-12-05",
@@ -1155,7 +1155,7 @@
         {
           "date": "2026-12-06",
           "time": "11:00",
-          "note": "| complet Conte musical de marionnettes"
+          "note": "| complet Dates passées"
         }
       ],
       "warnings": []
