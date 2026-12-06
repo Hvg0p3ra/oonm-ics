@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:44:00.168580+00:00",
+  "generated_at": "2026-12-06T16:37:27.360022+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1137,11 +1137,11 @@
       ]
     },
     {
-      "id": "41397",
+      "id": "petit-parcours-bulbe",
       "title": "Petit Parcours : Bulbe",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/petit-parcours-bulbe/",
       "ticket_url": null,
-      "status": "sold_out",
+      "status": null,
       "lieu": "Opéra Comédie | Salle Bagouet",
       "duration_text": "±40mn",
       "duration_min": null,
@@ -1152,6 +1152,11 @@
       "occurrences": [
         {
           "date": "2026-12-05",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-12-05",
           "time": "09:30",
           "note": null
         },
@@ -1162,16 +1167,14 @@
         },
         {
           "date": "2026-12-06",
-          "time": "09:30",
-          "note": "Conte musical de marionnettes"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "11:00",
-          "note": "| complet Dates passées"
+          "time": null,
+          "note": null
         }
       ],
-      "warnings": []
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "2 date(s) issue(s) de la page programme, sans horaire"
+      ]
     },
     {
       "id": "quatuor-arod-2026",
@@ -1232,11 +1235,11 @@
       ]
     },
     {
-      "id": "40858",
+      "id": "harmonie-pilates-dec-2026",
       "title": "Harmonie : Pilates",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/harmonie-pilates-dec-2026/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/475-Harmonie",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": null,
       "lieu": "Opéra Comédie | Grand Foyer",
       "duration_text": "±1h",
       "duration_min": 60,
@@ -1245,19 +1248,17 @@
       "occurrences": [
         {
           "date": "2026-12-06",
-          "time": "10:00",
-          "note": "| complet"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "12:00",
-          "note": "| Bientôt complet"
+          "time": null,
+          "note": null
         }
       ],
-      "warnings": []
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
     },
     {
-      "id": "42324",
+      "id": "sextuor-le-soler-decembre-2026",
       "title": "Sextuor",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/sextuor-le-soler-decembre-2026/",
       "ticket_url": null,
@@ -1270,18 +1271,21 @@
       "occurrences": [
         {
           "date": "2026-12-06",
-          "time": "16:00",
+          "time": null,
           "note": null
         }
       ],
-      "warnings": []
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
     },
     {
       "id": "40833",
       "title": "Afterwork",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/afterwork-dec-2026/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/466-Afterworks",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": "sold_out",
       "lieu": "Opéra Comédie | Grand Foyer",
       "duration_text": "±2h",
       "duration_min": 120,
@@ -1291,7 +1295,7 @@
         {
           "date": "2026-12-08",
           "time": "19:00",
-          "note": "| Bientôt complet"
+          "note": "| complet"
         }
       ],
       "warnings": []
