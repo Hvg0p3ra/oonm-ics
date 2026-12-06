@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:40:24.099479+00:00",
+  "generated_at": "2026-12-06T09:44:00.168580+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1099,11 +1099,11 @@
       ]
     },
     {
-      "id": "40188",
+      "id": "concert-de-lavent-2027",
       "title": "Concert de l’Avent",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-de-lavent-2027/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/444-Concert-de-l-Avent",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": null,
       "lieu": "Opéra Comédie",
       "duration_text": "±1h50 avec entracte",
       "duration_min": 110,
@@ -1112,8 +1112,18 @@
       "occurrences": [
         {
           "date": "2026-12-04",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-12-04",
           "time": "20:00",
           "note": "Télécharger la feuille de salle"
+        },
+        {
+          "date": "2026-12-05",
+          "time": null,
+          "note": null
         },
         {
           "date": "2026-12-05",
@@ -1121,7 +1131,10 @@
           "note": "Dates passées"
         }
       ],
-      "warnings": []
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "2 date(s) issue(s) de la page programme, sans horaire"
+      ]
     },
     {
       "id": "41397",
@@ -1145,12 +1158,12 @@
         {
           "date": "2026-12-05",
           "time": "11:00",
-          "note": "Conte musical de marionnettes"
+          "note": null
         },
         {
           "date": "2026-12-06",
           "time": "09:30",
-          "note": "| complet"
+          "note": "Conte musical de marionnettes"
         },
         {
           "date": "2026-12-06",
@@ -1161,11 +1174,11 @@
       "warnings": []
     },
     {
-      "id": "40231",
+      "id": "quatuor-arod-2026",
       "title": "Quatuor Arod",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/quatuor-arod-2026/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/453-Quatuor-Arod",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": null,
       "lieu": "Salle Molière | Opéra Comédie",
       "duration_text": "±1h30 avec entracte",
       "duration_min": 90,
@@ -1176,18 +1189,26 @@
       "occurrences": [
         {
           "date": "2026-12-05",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-12-05",
           "time": "19:00",
           "note": "| Bientôt complet Télecharger le programme de salle"
         }
       ],
-      "warnings": []
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
     },
     {
-      "id": "41100",
+      "id": "scene-ouverte-classique-decembre-2026",
       "title": "Scène ouverte classique",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/scene-ouverte-classique-decembre-2026/",
       "ticket_url": null,
-      "status": "cancelled",
+      "status": null,
       "lieu": "Salle Molière | Opéra Comédie",
       "duration_text": null,
       "duration_min": null,
@@ -1196,18 +1217,26 @@
       "occurrences": [
         {
           "date": "2026-12-05",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-12-05",
           "time": "17:00",
           "note": "| annulé"
         }
       ],
-      "warnings": []
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
     },
     {
       "id": "40858",
       "title": "Harmonie : Pilates",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/harmonie-pilates-dec-2026/",
-      "ticket_url": null,
-      "status": "sold_out",
+      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/475-Harmonie",
+      "status": "on_sale",
       "lieu": "Opéra Comédie | Grand Foyer",
       "duration_text": "±1h",
       "duration_min": 60,
@@ -1222,7 +1251,7 @@
         {
           "date": "2026-12-06",
           "time": "12:00",
-          "note": "| complet"
+          "note": "| Bientôt complet"
         }
       ],
       "warnings": []
