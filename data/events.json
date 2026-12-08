@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:58:34.400691+00:00",
+  "generated_at": "2026-12-08T16:58:03.615993+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1284,8 +1284,8 @@
       "id": "40833",
       "title": "Afterwork",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/afterwork-dec-2026/",
-      "ticket_url": null,
-      "status": "sold_out",
+      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/466-Afterworks",
+      "status": "on_sale",
       "lieu": "Opéra Comédie | Grand Foyer",
       "duration_text": "±2h",
       "duration_min": 120,
@@ -1295,7 +1295,7 @@
         {
           "date": "2026-12-08",
           "time": "19:00",
-          "note": "| complet"
+          "note": "| Bientôt complet"
         }
       ],
       "warnings": []
@@ -1418,7 +1418,7 @@
         {
           "date": "2026-12-31",
           "time": "18:00",
-          "note": null
+          "note": "| Bientôt complet"
         },
         {
           "date": "2027-01-01",
