@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:38:41.772706+00:00",
+  "generated_at": "2026-12-10T17:20:26.136034+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1843,7 +1843,7 @@
       "ticket_url": null,
       "status": "sold_out",
       "lieu": "Opéra Comédie | Salle Bagouet",
-      "duration_text": "±40mn",
+      "duration_text": "±30mn",
       "duration_min": null,
       "tarifs_text": "Enfant : 8€",
       "prices": [
