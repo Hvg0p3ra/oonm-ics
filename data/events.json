@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:20:26.136034+00:00",
+  "generated_at": "2026-12-11T10:32:25.770889+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1309,11 +1309,11 @@
       ]
     },
     {
-      "id": "42434",
+      "id": "opera-junior-nimes-decembre-2026",
       "title": "Opéra Junior",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/opera-junior-nimes-decembre-2026/",
       "ticket_url": null,
-      "status": "on_sale",
+      "status": null,
       "lieu": "Nîmes | Eglise Saint Dominique",
       "duration_text": null,
       "duration_min": null,
@@ -1322,11 +1322,19 @@
       "occurrences": [
         {
           "date": "2026-12-10",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-12-10",
           "time": "20:00",
           "note": null
         }
       ],
-      "warnings": []
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
     },
     {
       "id": "43226",
@@ -1969,6 +1977,26 @@
       "warnings": []
     },
     {
+      "id": "45342",
+      "title": "Quintette « Symphonique ! »",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/quintette-symphonique-st-jean-pla-de-corts-fevrier-2027/",
+      "ticket_url": null,
+      "status": "soon",
+      "lieu": "Saint-Jean-Pla-de-Corts | Salle Polyvalente",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2027-02-21",
+          "time": "17:00",
+          "note": null
+        }
+      ],
+      "warnings": []
+    },
+    {
       "id": "40842",
       "title": "Afterwork",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/afterwork-fev-2027/",
@@ -2130,6 +2158,26 @@
         {
           "date": "2027-03-06",
           "time": "19:00",
+          "note": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "45347",
+      "title": "Sextuor",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/sextuor-lunel-mars-2027/",
+      "ticket_url": null,
+      "status": "soon",
+      "lieu": "Lunel | Salle Georges-Brassens",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2027-03-06",
+          "time": "20:30",
           "note": null
         }
       ],
@@ -2324,6 +2372,26 @@
         {
           "date": "2027-03-19",
           "time": "20:00",
+          "note": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "45354",
+      "title": "Sextuor",
+      "url": "https://www.opera-orchestre-montpellier.fr/evenements/sextuor-2/",
+      "ticket_url": null,
+      "status": "soon",
+      "lieu": "Frontignan | Église Saint-Paul",
+      "duration_text": null,
+      "duration_min": null,
+      "tarifs_text": null,
+      "prices": [],
+      "occurrences": [
+        {
+          "date": "2027-03-20",
+          "time": "17:00",
           "note": null
         }
       ],
