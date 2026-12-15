@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:25:11.274988+00:00",
+  "generated_at": "2026-12-15T10:32:06.952333+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -2408,29 +2408,6 @@
         {
           "date": "2027-03-20",
           "time": "17:00",
-          "note": null
-        }
-      ],
-      "warnings": []
-    },
-    {
-      "id": "44998",
-      "title": "Trio violon violoncelle flûte",
-      "url": "https://www.opera-orchestre-montpellier.fr/evenements/trio-violon-violoncelle-flute-saint-sebastien-daigrefeuille/",
-      "ticket_url": null,
-      "status": "on_sale",
-      "lieu": "Saint-Sébastien-d'Aigrefeuille | Temple",
-      "duration_text": null,
-      "duration_min": null,
-      "tarifs_text": "12 € (abonnés : 5 € | moins de 12 ans : gratuit)",
-      "prices": [
-        12.0,
-        5.0
-      ],
-      "occurrences": [
-        {
-          "date": "2027-03-21",
-          "time": "16:00",
           "note": null
         }
       ],
