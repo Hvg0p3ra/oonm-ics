@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:35:57.439114+00:00",
+  "generated_at": "2026-12-18T16:26:01.503619+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1455,7 +1455,7 @@
         {
           "date": "2027-01-01",
           "time": "12:00",
-          "note": null
+          "note": "| Bientôt complet"
         }
       ],
       "warnings": []
@@ -1529,8 +1529,11 @@
       "lieu": "Mèze | Église Saint-Hilaire",
       "duration_text": null,
       "duration_min": null,
-      "tarifs_text": null,
-      "prices": [],
+      "tarifs_text": "de 10€ à 15€",
+      "prices": [
+        15.0,
+        10.0
+      ],
       "occurrences": [
         {
           "date": "2027-01-03",
@@ -1999,8 +2002,8 @@
       "ticket_url": null,
       "status": "soon",
       "lieu": "Saint-Jean-Pla-de-Corts | Salle Polyvalente",
-      "duration_text": null,
-      "duration_min": null,
+      "duration_text": "± 1h25",
+      "duration_min": 85,
       "tarifs_text": null,
       "prices": [],
       "occurrences": [
