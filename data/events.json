@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:38:10.743435+00:00",
+  "generated_at": "2026-12-23T09:40:14.373465+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1425,7 +1425,7 @@
         {
           "date": "2026-12-27",
           "time": "17:00",
-          "note": null
+          "note": "Dates passées"
         }
       ],
       "warnings": []
@@ -1785,7 +1785,7 @@
         {
           "date": "2027-01-22",
           "time": "20:00",
-          "note": null
+          "note": "| Bientôt complet"
         }
       ],
       "warnings": []
@@ -2460,8 +2460,8 @@
       "id": "40751",
       "title": "Youssoupha : Gospel Symphonique Expérience",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/youssoupha-gospel-symphonique-experience-2027/",
-      "ticket_url": null,
-      "status": "sold_out",
+      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/508-Youssoupha",
+      "status": "on_sale",
       "lieu": "Opéra Comédie",
       "duration_text": null,
       "duration_min": null,
@@ -2472,6 +2472,11 @@
         10.0
       ],
       "occurrences": [
+        {
+          "date": "2027-03-26",
+          "time": "20:00",
+          "note": null
+        },
         {
           "date": "2027-03-27",
           "time": "20:00",
