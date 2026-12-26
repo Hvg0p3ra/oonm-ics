@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:26:57.202281+00:00",
+  "generated_at": "2026-12-26T16:24:41.780158+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1434,8 +1434,8 @@
       "id": "40059",
       "title": "Concert du Nouvel An",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-du-nouvel-an-2027/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/425-Concert-du-Nouvel-An",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": "sold_out",
       "lieu": "Opéra Berlioz | Le Corum",
       "duration_text": "±1h20 sans entracte",
       "duration_min": 80,
@@ -1455,7 +1455,7 @@
         {
           "date": "2027-01-01",
           "time": "12:00",
-          "note": "| Bientôt complet"
+          "note": "| complet"
         }
       ],
       "warnings": []
