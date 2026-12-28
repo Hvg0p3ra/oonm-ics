@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:25:15.946256+00:00",
+  "generated_at": "2026-12-28T09:48:29.931840+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1395,11 +1395,11 @@
       ]
     },
     {
-      "id": "39996",
+      "id": "le-baiser-de-la-fee",
       "title": "Le Baiser de la fée",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/le-baiser-de-la-fee/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/397-Le-Baiser-de-la-fee",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": null,
       "lieu": "Opéra Comédie",
       "duration_text": "± 2h30 avec entracte",
       "duration_min": 150,
@@ -1414,7 +1414,17 @@
       "occurrences": [
         {
           "date": "2026-12-22",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-12-22",
           "time": "19:00",
+          "note": null
+        },
+        {
+          "date": "2026-12-23",
+          "time": null,
           "note": null
         },
         {
@@ -1424,18 +1434,26 @@
         },
         {
           "date": "2026-12-27",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-12-27",
           "time": "17:00",
           "note": "| Bientôt complet Dates passées"
         }
       ],
-      "warnings": []
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "3 date(s) issue(s) de la page programme, sans horaire"
+      ]
     },
     {
       "id": "40059",
       "title": "Concert du Nouvel An",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-du-nouvel-an-2027/",
-      "ticket_url": null,
-      "status": "sold_out",
+      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/425-Concert-du-Nouvel-An",
+      "status": "on_sale",
       "lieu": "Opéra Berlioz | Le Corum",
       "duration_text": "±1h20 sans entracte",
       "duration_min": 80,
@@ -1450,12 +1468,12 @@
         {
           "date": "2026-12-31",
           "time": "18:00",
-          "note": "| complet"
+          "note": "| Bientôt complet"
         },
         {
           "date": "2027-01-01",
           "time": "12:00",
-          "note": "| complet"
+          "note": "| Bientôt complet"
         }
       ],
       "warnings": []
@@ -2780,8 +2798,8 @@
       "id": "40855",
       "title": "Harmonie : Yoga",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/harmonie-yoga-avril-2027/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/472-Harmonie",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": "sold_out",
       "lieu": "Opéra Comédie | Grand Foyer",
       "duration_text": "±1h",
       "duration_min": 60,
@@ -2796,7 +2814,7 @@
         {
           "date": "2027-04-25",
           "time": "12:00",
-          "note": "| Bientôt complet"
+          "note": "| complet"
         }
       ],
       "warnings": []
