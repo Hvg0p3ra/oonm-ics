@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:40:17.679701+00:00",
+  "generated_at": "2026-12-30T17:42:31.031836+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1482,8 +1482,8 @@
       "id": "40739",
       "title": "Réveillon à l’Opéra",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/reveillon-avec-barbara-butch-2027/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/505-Reveillon-avec-Barbara-Butch",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": "sold_out",
       "lieu": "Opéra Comédie",
       "duration_text": null,
       "duration_min": null,
@@ -1493,7 +1493,7 @@
         {
           "date": "2026-12-31",
           "time": "21:00",
-          "note": "| Bientôt complet"
+          "note": "| complet"
         }
       ],
       "warnings": []
@@ -2710,8 +2710,8 @@
       "id": "40769",
       "title": "Buster Keaton : Le Mécano de la General",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/cine-concert-buster-keaton-le-mecano-de-la-general/",
-      "ticket_url": "https://billetterie.opera-orchestre-montpellier.fr/agenda/509-Cine-concert",
-      "status": "on_sale",
+      "ticket_url": null,
+      "status": "sold_out",
       "lieu": "Opéra Berlioz | Le Corum",
       "duration_text": null,
       "duration_min": null,
@@ -2723,7 +2723,7 @@
         {
           "date": "2027-04-23",
           "time": "20:00",
-          "note": "| Bientôt complet"
+          "note": "| complet"
         }
       ],
       "warnings": []
