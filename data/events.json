@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:38:33.572396+00:00",
+  "generated_at": "2027-01-01T17:03:06.864003+00:00",
   "source": "https://www.opera-orchestre-montpellier.fr/saison-26-27/saison-2026-2027/",
   "events": [
     {
@@ -1449,11 +1449,11 @@
       ]
     },
     {
-      "id": "40059",
+      "id": "concert-du-nouvel-an-2027",
       "title": "Concert du Nouvel An",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-du-nouvel-an-2027/",
       "ticket_url": null,
-      "status": "sold_out",
+      "status": null,
       "lieu": "Opéra Berlioz | Le Corum",
       "duration_text": "±1h20 sans entracte",
       "duration_min": 80,
@@ -1467,23 +1467,31 @@
       "occurrences": [
         {
           "date": "2026-12-31",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-12-31",
           "time": "18:00",
           "note": "| complet"
         },
         {
           "date": "2027-01-01",
-          "time": "12:00",
-          "note": "| complet"
+          "time": null,
+          "note": null
         }
       ],
-      "warnings": []
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "2 date(s) issue(s) de la page programme, sans horaire"
+      ]
     },
     {
-      "id": "40739",
+      "id": "reveillon-avec-barbara-butch-2027",
       "title": "Réveillon à l’Opéra",
       "url": "https://www.opera-orchestre-montpellier.fr/evenements/reveillon-avec-barbara-butch-2027/",
       "ticket_url": null,
-      "status": "sold_out",
+      "status": null,
       "lieu": "Opéra Comédie",
       "duration_text": null,
       "duration_min": null,
@@ -1492,11 +1500,19 @@
       "occurrences": [
         {
           "date": "2026-12-31",
+          "time": null,
+          "note": null
+        },
+        {
+          "date": "2026-12-31",
           "time": "21:00",
           "note": "| complet"
         }
       ],
-      "warnings": []
+      "warnings": [
+        "bloc 'Prochaines dates' introuvable : horaires inconnus",
+        "1 date(s) issue(s) de la page programme, sans horaire"
+      ]
     },
     {
       "id": "42345",
